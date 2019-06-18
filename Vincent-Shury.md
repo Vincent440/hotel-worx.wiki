@@ -2,13 +2,19 @@
 
 ***
 
-* ## ROUTES 
-*  ### HTML-ROUTES
-
-   * 
-   * 
-   * 
-*  ### API-ROUTES
+## ROUTES 
+### HTML-ROUTES
+ * DASHBOARD `"/"` **_Main landing page_**
+   * Create Reservation `"/reserve/new"`
+   * Update Reservation `"/reserve/update"`
+   * view incoming arrivals `"/arrivals"`
+   * view In-House-guests `"/guests-in-house"`
+   * Cashier Accounting `"/billing"`
+   * Reports `"/reports/"`
+     * `"/reports/house-keeping"`
+     * `"/reports/detailed-availability"`
+     * `"/reports/house-status"`
+### API-ROUTES
 
    * 
    *
