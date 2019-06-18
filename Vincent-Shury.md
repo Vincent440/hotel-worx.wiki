@@ -3,15 +3,9 @@
 ***
 
 ## ROUTES 
-### HTML-ROUTES
+### HTML-ROUTE
  * DASHBOARD `"/"` **_Main React landing page_**
-   * view incoming arrivals `"/arrivals"`
-   * view in-house-guests `"/guests-in-house"`
-   * Cashier accounting `"/billing"`
-   * Reports `"/reports/"`
-     * `"/reports/house-keeping"`
-     * `"/reports/detailed-availability"`
-     * `"/reports/house-status"`
+
 ### API-ROUTES
 
  * CREATE RESERVATION
@@ -21,12 +15,19 @@
  * PUT RESERVATION-TO-UPDATE
     * Update reservation `"/reserve/update/:id"`
  * GET ARRIVALS
+    * view incoming arrivals `"/arrivals"`
  * GET IN-HOUSE-GUESTS/VISITORS
+    * view in-house-guests `"/guests-in-house"`
  * GET BILLING DATA
- * GET HOUSEKEEPING REPORT
- * GET DETAILED AVAILABILITY 
- * GET HOUSE STATUS
+    * Cashier accounting `"/billing"`
 
+ * Reports `"/reports/"`
+   * GET HOUSEKEEPING REPORT
+      * `"/reports/house-keeping"`
+   * GET DETAILED AVAILABILITY 
+      * `"/reports/detailed-availability"`
+   * GET HOUSE STATUS
+      * `"/reports/house-status"`
 ***
 
 * ## PASSPORT-USER-AUTHENTICATION/EXPRESS-SESSION
