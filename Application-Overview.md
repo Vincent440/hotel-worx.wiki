@@ -6,6 +6,7 @@
 ## user is granted access based on access level after valid login
 
 ###  **employee-access**
+*  Access to reports
 *  room reservations
    * create reservations
    * update reservations
