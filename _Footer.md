@@ -1,1 +1,1 @@
-_**Hotel-Worx**_
+[_**Hotel-Worx**_](https://hotelworx.herokuapp.com/) [_Vincent Shury_](https://vincent440.github.io/) | [_Mike Gullo_](https://mike14747.github.io/) | [_Sibel Baslamisli_](https://sialbul.github.io/sibel-portfolio/)
