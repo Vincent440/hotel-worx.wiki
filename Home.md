@@ -12,6 +12,6 @@ Sibel:
 * Testing
 
 Vince:
-* Routes
-* Controllers
+* Routes API-HTML
+* Controllers MySQL ORM
 * Passport Authentication and Session Storage
