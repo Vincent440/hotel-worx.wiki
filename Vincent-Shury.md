@@ -4,9 +4,7 @@
 
 ## ROUTES 
 ### HTML-ROUTES
- * DASHBOARD `"/"` **_Main landing page_**
-   * Create reservation `"/reserve/new"`
-   * Update reservation `"/reserve/update"`
+ * DASHBOARD `"/"` **_Main React landing page_**
    * view incoming arrivals `"/arrivals"`
    * view in-house-guests `"/guests-in-house"`
    * Cashier accounting `"/billing"`
@@ -16,9 +14,12 @@
      * `"/reports/house-status"`
 ### API-ROUTES
 
- * CREATE NEW-RESERVATION
+ * CREATE RESERVATION
+    * Create reservation `"/reserve/new"`
  * GET RESERVATION-TO-UPDATE
- * PUT UPDATED-RESERVATION
+    * Update reservation `"/reserve/update/:id"`
+ * PUT RESERVATION-TO-UPDATE
+    * Update reservation `"/reserve/update/:id"`
  * GET ARRIVALS
  * GET IN-HOUSE-GUESTS/VISITORS
  * GET BILLING DATA
