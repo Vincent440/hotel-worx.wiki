@@ -5,11 +5,11 @@
 ## ROUTES 
 ### HTML-ROUTES
  * DASHBOARD `"/"` **_Main landing page_**
-   * Create Reservation `"/reserve/new"`
-   * Update Reservation `"/reserve/update"`
+   * Create reservation `"/reserve/new"`
+   * Update reservation `"/reserve/update"`
    * view incoming arrivals `"/arrivals"`
-   * view In-House-guests `"/guests-in-house"`
-   * Cashier Accounting `"/billing"`
+   * view in-house-guests `"/guests-in-house"`
+   * Cashier accounting `"/billing"`
    * Reports `"/reports/"`
      * `"/reports/house-keeping"`
      * `"/reports/detailed-availability"`
