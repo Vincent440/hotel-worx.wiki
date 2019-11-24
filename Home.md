@@ -1,4 +1,4 @@
-# Welcome to the hotel-worx wiki!
+# Welcome to the Hotelworx wiki!
 
 ## Roles
 Mike:
@@ -12,6 +12,6 @@ Sibel:
 * Testing
 
 Vince:
-* Routes API-HTML
-* Controllers MySQL ORM
-* Passport Authentication and Session Storage
+* Routes - Back-end API & Client side routing
+* Controllers - MySQL ORM
+* Authentication - using Passport Authentication and express-mysql-session storage
